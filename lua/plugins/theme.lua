@@ -1,0 +1,1 @@
+/home/mtnstar/.config/omarchy/current/theme/neovim.lua
